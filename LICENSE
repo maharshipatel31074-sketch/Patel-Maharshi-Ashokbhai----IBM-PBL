@@ -1,0 +1,40 @@
+MIT License
+
+Copyright (c) 2024 Smart Healthcare Recommendation System
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Dataset Attribution:
+The UCI Diabetes 130-US Hospitals dataset included in this project is licensed
+under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Citation:
+Clore, M., Cios, K., DeShazo, J., & Strack, B. (2014).
+Diabetes 130-US Hospitals for Years 1999-2008 [Dataset].
+UCI Machine Learning Repository.
+https://doi.org/10.24432/C5230J
+
+Original Publication:
+Strack, B., DeShazo, J.P., Gennings, C., et al.
+"Impact of HbA1c Measurement on Hospital Readmission Rates:
+Analysis of 70,000 Clinical Database Patient Records."
+BioMed Research International, 2014.
+Article ID 781670. https://doi.org/10.1155/2014/781670

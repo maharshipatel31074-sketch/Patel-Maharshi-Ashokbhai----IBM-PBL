@@ -1,0 +1,56 @@
+[
+  {
+    "timestamp": "2026-12-20T01:26:35.961706",
+    "risk_category": "Moderate Risk",
+    "probability": 0.420105656549606,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T01:27:59.219841",
+    "risk_category": "Moderate Risk",
+    "probability": 0.4039900866555447,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T01:40:00.065604",
+    "risk_category": "Moderate Risk",
+    "probability": 0.42279569547992585,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T01:40:48.262428",
+    "risk_category": "High Risk",
+    "probability": 0.6131228454536101,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T01:41:37.469316",
+    "risk_category": "Low Risk",
+    "probability": 0.22521736371931148,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T14:51:39.694017",
+    "risk_category": "Moderate Risk",
+    "probability": 0.40399008665554453,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T15:30:39.669062",
+    "risk_category": "Moderate Risk",
+    "probability": 0.4039900866555446,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T15:45:10.985167",
+    "risk_category": "Moderate Risk",
+    "probability": 0.40399008665554476,
+    "model_name": "Random Forest"
+  },
+  {
+    "timestamp": "2026-12-20T23:48:13.083551",
+    "risk_category": "Moderate Risk",
+    "probability": 0.3928986121531344,
+    "model_name": "Random Forest"
+  }
+]
